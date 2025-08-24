@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Educational Sorting Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="top-fixed">
+    <h1>Sorting Visualizer</h1>
+    <div id="controls">
+      <div class="custom-select">
+        <div class="select-selected">Bubble</div>
+        <div class="select-items select-hide">
+          <div>Bubble</div>
+          <div>Selection</div>
+          <div>Insertion</div>
+          <div>Merge</div>
+          <div>Quick</div>
+          <div>Heap</div>
+          <div>Counting</div>
+        </div>
+      </div>
+
+      <input type="range" id="sizeSlider" min="10" max="150" value="50">
+      <input type="range" id="speedSlider" min="1" max="1000" value="300">
+      <button onclick="generateArray()">New Array</button>
+      <button onclick="startSort()">Start</button>
+      <button onclick="pauseSorting()">Pause</button>
+      <button onclick="resumeSorting()">Resume</button>
+    </div>
+    <div id="explanation-box">
+      <h3>🧠 What's Happening?</h3>
+      <p id="process-text">Press Start to visualize.</p>
+    </div>
+  </div>
+  
+  <div id="bars-container"></div>
+
+  <div id="scrollable-body">
+    <div id="info">
+      <h3>⏱️ Time & Space Complexity</h3>
+      <p id="complexity-text">Select an algorithm</p>
+    </div>
+    <div id="theory-box">
+      <h3>📘 Theory</h3>
+      <p id="theory-text">Learn how it works</p>
+    </div>
+  </div>
+  <footer>&copy; 2025 Your Name</footer>
+  <script src="script.js"></script>
+</body>
+</html>
